@@ -1,12 +1,12 @@
 # Per començar
 
-Omarchy s'instal·la amb una ISO. Pots triar entre una instal·lació de disc complet, que ocupa tot el disc, o una instal·lació en espai lliure, que col·loca Omarchy a l'espai no assignat d'un disc — així és com fas l'arrencada dual al costat de Windows o d'un altre sistema operatiu (consulta [instal·lació d'arrencada dual](50-dual-boot-install.md) — tingues en compte que primer hauràs de desactivar BitLocker a Windows). Sigui com sigui, la instal·lació activa per defecte el xifratge complet, i l'opció de disc complet esborrarà el disc seleccionat, així que assegura't de fer una còpia de seguretat abans d'utilitzar-ne un que ja existeix!
+Omarchy s'instal·la amb una ISO. Pots triar entre una instal·lació de disc complet, que ocupa tot el disc, o una instal·lació en espai lliure, que col·loca Omarchy a l'espai no assignat d'un disc — així és com fas l'arrencada dual al costat de Windows o d'un altre sistema operatiu (consulta [instal·lació d'arrencada dual](04-dual-boot-install.md) — tingues en compte que primer hauràs de desactivar BitLocker a Windows). Sigui com sigui, la instal·lació activa per defecte el xifratge complet, i l'opció de disc complet esborrarà el disc seleccionat, així que assegura't de fer una còpia de seguretat abans d'utilitzar-ne un que ja existeix!
 
-En un Mac amb Apple Silicon, s'instal·la des de macOS, sense ISO ni memòria USB. Consulta [Omarchy per a Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+En un Mac amb Apple Silicon, s'instal·la des de macOS, sense ISO ni memòria USB. Consulta [Omarchy per a Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 [Descarrega la ISO d'Omarchy](https://omarchy.org/) primer, posa-la en una memòria USB (utilitza [Rufus](https://rufus.ie/) a Windows, [balenaEtcher](https://etcher.balena.io/) a Mac, o [caligula](https://github.com/ifd3f/caligula) a Linux), i arrenca des de la memòria.
 
-Desactiva **Secure Boot** a la configuració UEFI abans d'arrencar la memòria USB, però deixa **TPM 2.0** activat. Pots [configurar Secure Boot](48-security.md#secure-boot) un cop Omarchy estigui instal·lat.
+Desactiva **Secure Boot** a la configuració UEFI abans d'arrencar la memòria USB, però deixa **TPM 2.0** activat. Pots [configurar Secure Boot](49-security.md#secure-boot) un cop Omarchy estigui instal·lat.
 
 Després respon les preguntes de configuració i confirma-les així:
 
@@ -24,17 +24,17 @@ El xifratge de disc complet no et permetrà introduir la contrasenya des d'un te
 
 ### Instal·lació per a un altre propietari
 
-Si estàs configurant una màquina per a una altra persona — un familiar, un empleat nou, un comprador — no hauries de respondre les preguntes personals en nom seu. Prem `Ctrl + C` a la primera pantalla de l'instal·lador (la de selecció del teclat), i Omarchy t'oferirà preparar la màquina per a un altre propietari. El sistema s'instal·la de seguida, però tota la configuració personal — disposició del teclat, nom d'usuari, contrasenya — es deixa per a quan la màquina arrenqui per primera vegada. El disc continua xifrat, i la contrasenya que el nou propietari triï en aquesta primera arrencada també esdevé la contrasenya de xifratge. (Una màquina que ja has estat utilitzant també es pot lliurar sense reinstal·lar-la — consulta [restablir l'ordinador](48-security.md).)
+Si estàs configurant una màquina per a una altra persona — un familiar, un empleat nou, un comprador — no hauries de respondre les preguntes personals en nom seu. Prem `Ctrl + C` a la primera pantalla de l'instal·lador (la de selecció del teclat), i Omarchy t'oferirà preparar la màquina per a un altre propietari. El sistema s'instal·la de seguida, però tota la configuració personal — disposició del teclat, nom d'usuari, contrasenya — es deixa per a quan la màquina arrenqui per primera vegada. El disc continua xifrat, i la contrasenya que el nou propietari triï en aquesta primera arrencada també esdevé la contrasenya de xifratge. (Una màquina que ja has estat utilitzant també es pot lliurar sense reinstal·lar-la — consulta [restablir l'ordinador](49-security.md).)
 
 ### Instal·lacions desateses
 
-La ISO també es pot instal·lar completament sola — sense teclat, sense assistent — quan rep la seva configuració en un segon disc. Aquesta és la manera de tractar Omarchy com una imatge base per a VM i parcs de màquines. Consulta [instal·lacions desateses](51-unattended-installs.md).
+La ISO també es pot instal·lar completament sola — sense teclat, sense assistent — quan rep la seva configuració en un segon disc. Aquesta és la manera de tractar Omarchy com una imatge base per a VM i parcs de màquines. Consulta [instal·lacions desateses](06-unattended-installs.md).
 
 ### Xifratge
 
 Omarchy sempre s'instal·la amb xifratge. És l'opció segura i responsable per a qualsevol ordinador que es pugui perdre o robar. No vols que ningú que tingui accés al teu maquinari pugui accedir a les teves dades!
 
-Per a una màquina que ha d'arrencar sense ningú allà per escriure la contrasenya del disc, com una màquina remota o una que has lliurat a un agent, activa en canvi [Inici de sessió sense contrasenya](48-security.md#passwordless-login).
+Per a una màquina que ha d'arrencar sense ningú allà per escriure la contrasenya del disc, com una màquina remota o una que has lliurat a un agent, activa en canvi [Inici de sessió sense contrasenya](49-security.md#passwordless-login).
 
 ### Idioma
 

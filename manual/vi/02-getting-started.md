@@ -1,12 +1,12 @@
 # Bắt đầu
 
-Omarchy được cài đặt bằng một ISO. Bạn có thể chọn giữa cài đặt toàn bộ ổ đĩa, chiếm toàn bộ ổ đĩa, hoặc cài đặt vào vùng trống, đặt Omarchy vào vùng chưa được cấp phát trên một ổ đĩa — đó là cách bạn khởi động song song cùng Windows hoặc một hệ điều hành khác (xem [cài đặt khởi động song song](50-dual-boot-install.md) — lưu ý rằng bạn sẽ cần tắt BitLocker trong Windows trước). Dù chọn cách nào, cài đặt mặc định mã hóa toàn bộ, và tùy chọn toàn bộ ổ đĩa sẽ xóa sạch ổ đĩa đã chọn, vì vậy hãy nhớ sao lưu trước khi dùng một ổ đĩa hiện có!
+Omarchy được cài đặt bằng một ISO. Bạn có thể chọn giữa cài đặt toàn bộ ổ đĩa, chiếm toàn bộ ổ đĩa, hoặc cài đặt vào vùng trống, đặt Omarchy vào vùng chưa được cấp phát trên một ổ đĩa — đó là cách bạn khởi động song song cùng Windows hoặc một hệ điều hành khác (xem [cài đặt khởi động song song](04-dual-boot-install.md) — lưu ý rằng bạn sẽ cần tắt BitLocker trong Windows trước). Dù chọn cách nào, cài đặt mặc định mã hóa toàn bộ, và tùy chọn toàn bộ ổ đĩa sẽ xóa sạch ổ đĩa đã chọn, vì vậy hãy nhớ sao lưu trước khi dùng một ổ đĩa hiện có!
 
-Trên một máy Mac Apple Silicon, bạn cài đặt từ macOS thay vào đó, không cần ISO hay USB. Xem [Omarchy cho Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Trên một máy Mac Apple Silicon, bạn cài đặt từ macOS thay vào đó, không cần ISO hay USB. Xem [Omarchy cho Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 Trước tiên hãy [Tải xuống ISO Omarchy](https://omarchy.org/), chép nó vào một USB (dùng [Rufus](https://rufus.ie/) trên Windows, [balenaEtcher](https://etcher.balena.io/) trên Mac, hoặc [caligula](https://github.com/ifd3f/caligula) trên Linux), và khởi động từ USB đó.
 
-Tắt **Secure Boot** trong cài đặt UEFI của bạn trước khi khởi động USB, nhưng vẫn để **TPM 2.0** bật. Bạn có thể [thiết lập Secure Boot](48-security.md#secure-boot) sau khi Omarchy đã được cài đặt.
+Tắt **Secure Boot** trong cài đặt UEFI của bạn trước khi khởi động USB, nhưng vẫn để **TPM 2.0** bật. Bạn có thể [thiết lập Secure Boot](49-security.md#secure-boot) sau khi Omarchy đã được cài đặt.
 
 Sau đó trả lời các câu hỏi cấu hình, và xác nhận chúng như thế này:
 
@@ -24,17 +24,17 @@ Mã hóa toàn bộ ổ đĩa sẽ không cho phép bạn nhập mật khẩu t�
 
 ### Cài đặt cho một chủ sở hữu khác
 
-Nếu bạn đang thiết lập một máy cho người khác — một thành viên gia đình, một nhân viên mới, một người mua — bạn không nên trả lời các câu hỏi cá nhân thay cho họ. Nhấn `Ctrl + C` trên màn hình đầu tiên của trình cài đặt (phần chọn bàn phím), và Omarchy sẽ đề xuất chuẩn bị máy cho một chủ sở hữu khác thay vào đó. Hệ thống cài đặt ngay lập tức, nhưng toàn bộ thiết lập cá nhân — bố cục bàn phím, tên người dùng, mật khẩu — được hoãn lại cho đến khi máy khởi động lần đầu tiên. Ổ đĩa vẫn được mã hóa, và mật khẩu mà chủ sở hữu mới chọn trong lần khởi động đầu tiên đó cũng trở thành mật khẩu mã hóa. (Một máy bạn đã dùng cũng có thể được bàn giao mà không cần cài đặt lại — xem [đặt lại máy tính](48-security.md).)
+Nếu bạn đang thiết lập một máy cho người khác — một thành viên gia đình, một nhân viên mới, một người mua — bạn không nên trả lời các câu hỏi cá nhân thay cho họ. Nhấn `Ctrl + C` trên màn hình đầu tiên của trình cài đặt (phần chọn bàn phím), và Omarchy sẽ đề xuất chuẩn bị máy cho một chủ sở hữu khác thay vào đó. Hệ thống cài đặt ngay lập tức, nhưng toàn bộ thiết lập cá nhân — bố cục bàn phím, tên người dùng, mật khẩu — được hoãn lại cho đến khi máy khởi động lần đầu tiên. Ổ đĩa vẫn được mã hóa, và mật khẩu mà chủ sở hữu mới chọn trong lần khởi động đầu tiên đó cũng trở thành mật khẩu mã hóa. (Một máy bạn đã dùng cũng có thể được bàn giao mà không cần cài đặt lại — xem [đặt lại máy tính](49-security.md).)
 
 ### Cài đặt không cần người trông
 
-ISO cũng có thể tự cài đặt hoàn toàn — không bàn phím, không trình hướng dẫn — khi nó được cung cấp cấu hình trên một ổ đĩa thứ hai. Đó là cách coi Omarchy như một ảnh nền cho các VM và các máy trong một đội máy. Xem [cài đặt không cần người trông](51-unattended-installs.md).
+ISO cũng có thể tự cài đặt hoàn toàn — không bàn phím, không trình hướng dẫn — khi nó được cung cấp cấu hình trên một ổ đĩa thứ hai. Đó là cách coi Omarchy như một ảnh nền cho các VM và các máy trong một đội máy. Xem [cài đặt không cần người trông](06-unattended-installs.md).
 
 ### Mã hóa
 
 Omarchy luôn được cài đặt kèm mã hóa. Đó là lựa chọn an toàn, có trách nhiệm cho bất kỳ máy tính nào có thể bị mất hoặc bị đánh cắp. Bạn không muốn bất kỳ ai có quyền tiếp cận phần cứng của bạn lại có thể lấy được dữ liệu của bạn!
 
-Đối với một máy phải khởi động mà không có ai ở đó để nhập mật khẩu ổ đĩa, như một máy từ xa hoặc một máy bạn đã giao cho một agent, hãy bật [Đăng nhập không cần mật khẩu](48-security.md#passwordless-login) thay vào đó.
+Đối với một máy phải khởi động mà không có ai ở đó để nhập mật khẩu ổ đĩa, như một máy từ xa hoặc một máy bạn đã giao cho một agent, hãy bật [Đăng nhập không cần mật khẩu](49-security.md#passwordless-login) thay vào đó.
 
 ### Ngôn ngữ
 

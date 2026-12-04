@@ -1,12 +1,12 @@
 # Primeiros passos
 
-O Omarchy é instalado usando uma ISO. Você pode escolher entre uma instalação em disco inteiro, que ocupa a unidade inteira, ou uma instalação em espaço livre, que coloca o Omarchy no espaço não alocado de uma unidade — é assim que você faz dual boot ao lado do Windows ou de outro sistema operacional (consulte [instalação em dual boot](50-dual-boot-install.md) — observe que primeiro você precisará desativar o BitLocker no Windows). De qualquer forma, a instalação usa criptografia completa por padrão, e a opção de disco inteiro apagará a unidade selecionada, portanto, faça um backup antes de usar uma unidade existente!
+O Omarchy é instalado usando uma ISO. Você pode escolher entre uma instalação em disco inteiro, que ocupa a unidade inteira, ou uma instalação em espaço livre, que coloca o Omarchy no espaço não alocado de uma unidade — é assim que você faz dual boot ao lado do Windows ou de outro sistema operacional (consulte [instalação em dual boot](04-dual-boot-install.md) — observe que primeiro você precisará desativar o BitLocker no Windows). De qualquer forma, a instalação usa criptografia completa por padrão, e a opção de disco inteiro apagará a unidade selecionada, portanto, faça um backup antes de usar uma unidade existente!
 
-Em um Mac com Apple Silicon, você instala a partir do macOS, sem ISO ou pen drive USB. Consulte [Omarchy para Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Em um Mac com Apple Silicon, você instala a partir do macOS, sem ISO ou pen drive USB. Consulte [Omarchy para Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 Primeiro, [baixe a ISO do Omarchy](https://omarchy.org/), coloque-a em um pen drive USB (use o [Rufus](https://rufus.ie/) no Windows, o [balenaEtcher](https://etcher.balena.io/) no Mac ou o [caligula](https://github.com/ifd3f/caligula) no Linux) e inicialize a partir do pen drive.
 
-Desative o **Secure Boot** nas configurações UEFI antes de inicializar pelo pen drive USB, mas mantenha o **TPM 2.0** ativado. Você pode [configurar o Secure Boot](48-security.md#secure-boot) depois que o Omarchy estiver instalado.
+Desative o **Secure Boot** nas configurações UEFI antes de inicializar pelo pen drive USB, mas mantenha o **TPM 2.0** ativado. Você pode [configurar o Secure Boot](49-security.md#secure-boot) depois que o Omarchy estiver instalado.
 
 Em seguida, responda às perguntas de configuração e confirme-as assim:
 
@@ -24,17 +24,17 @@ A criptografia de disco inteiro não permitirá que você digite a senha com um 
 
 ### Instalando para outro proprietário
 
-Se você está configurando uma máquina para outra pessoa — um familiar, um novo funcionário, um comprador — não deve responder às perguntas pessoais em nome dela. Pressione `Ctrl + C` na primeiríssima tela do instalador (a de seleção do teclado), e o Omarchy oferecerá preparar a máquina para outro proprietário. O sistema é instalado imediatamente, mas toda a configuração pessoal — layout do teclado, nome de usuário, senha — é adiada até a máquina ser inicializada pela primeira vez. A unidade continua criptografada, e a senha que o novo proprietário escolher nessa primeira inicialização também se torna a senha de criptografia. (Uma máquina que você já vinha usando também pode ser entregue sem reinstalação — consulte [redefinindo o computador](48-security.md).)
+Se você está configurando uma máquina para outra pessoa — um familiar, um novo funcionário, um comprador — não deve responder às perguntas pessoais em nome dela. Pressione `Ctrl + C` na primeiríssima tela do instalador (a de seleção do teclado), e o Omarchy oferecerá preparar a máquina para outro proprietário. O sistema é instalado imediatamente, mas toda a configuração pessoal — layout do teclado, nome de usuário, senha — é adiada até a máquina ser inicializada pela primeira vez. A unidade continua criptografada, e a senha que o novo proprietário escolher nessa primeira inicialização também se torna a senha de criptografia. (Uma máquina que você já vinha usando também pode ser entregue sem reinstalação — consulte [redefinindo o computador](49-security.md).)
 
 ### Instalações não assistidas
 
-A ISO também pode instalar completamente sozinha — sem teclado, sem assistente — quando recebe a sua configuração em uma segunda unidade. É assim que se trata o Omarchy como uma imagem base para VMs e frotas de máquinas. Consulte [instalações não assistidas](51-unattended-installs.md).
+A ISO também pode instalar completamente sozinha — sem teclado, sem assistente — quando recebe a sua configuração em uma segunda unidade. É assim que se trata o Omarchy como uma imagem base para VMs e frotas de máquinas. Consulte [instalações não assistidas](06-unattended-installs.md).
 
 ### Criptografia
 
 O Omarchy é sempre instalado com criptografia. É a escolha segura e responsável para qualquer computador que possa ser perdido ou roubado. Você não quer que qualquer pessoa com acesso ao seu hardware consiga obter os seus dados!
 
-Para uma máquina que precisa inicializar sem ninguém presente para digitar a senha do disco, como uma máquina remota ou uma que você entregou a um agent, ative o [login sem senha](48-security.md#passwordless-login).
+Para uma máquina que precisa inicializar sem ninguém presente para digitar a senha do disco, como uma máquina remota ou uma que você entregou a um agent, ative o [login sem senha](49-security.md#passwordless-login).
 
 ### Idioma
 

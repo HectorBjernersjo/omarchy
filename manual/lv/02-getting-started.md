@@ -1,12 +1,12 @@
 # Darba sākšana
 
-Omarchy instalē, izmantojot ISO. Varat izvēlēties starp pilna diska instalāciju, kas pārņem visu disku, vai brīvās vietas instalāciju, kas ievieto Omarchy diska nepiešķirtajā vietā — tā jūs varat veikt duālo sāknēšanu līdzās Windows vai citai OS (skatiet [duālās sāknēšanas instalācija](50-dual-boot-install.md) — ņemiet vērā, ka vispirms Windows sistēmā būs jāizslēdz BitLocker). Jebkurā gadījumā instalācija pēc noklusējuma izmanto pilnu šifrēšanu, un pilna diska opcija izdzēsīs atlasīto disku, tāpēc pirms esoša diska izmantošanas noteikti izveidojiet rezerves kopiju!
+Omarchy instalē, izmantojot ISO. Varat izvēlēties starp pilna diska instalāciju, kas pārņem visu disku, vai brīvās vietas instalāciju, kas ievieto Omarchy diska nepiešķirtajā vietā — tā jūs varat veikt duālo sāknēšanu līdzās Windows vai citai OS (skatiet [duālās sāknēšanas instalācija](04-dual-boot-install.md) — ņemiet vērā, ka vispirms Windows sistēmā būs jāizslēdz BitLocker). Jebkurā gadījumā instalācija pēc noklusējuma izmanto pilnu šifrēšanu, un pilna diska opcija izdzēsīs atlasīto disku, tāpēc pirms esoša diska izmantošanas noteikti izveidojiet rezerves kopiju!
 
-Apple Silicon Mac datorā instalēšana notiek no macOS, bez ISO vai USB zibatmiņas. Skatiet [Omarchy priekš Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Apple Silicon Mac datorā instalēšana notiek no macOS, bez ISO vai USB zibatmiņas. Skatiet [Omarchy priekš Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 [Vispirms lejupielādējiet Omarchy ISO](https://omarchy.org/), ierakstiet to USB zibatmiņā (izmantojiet [Rufus](https://rufus.ie/) Windows sistēmā, [balenaEtcher](https://etcher.balena.io/) Mac datorā vai [caligula](https://github.com/ifd3f/caligula) Linux sistēmā) un sāknējiet no zibatmiņas.
 
-Pirms USB zibatmiņas sāknēšanas UEFI iestatījumos izslēdziet **Secure Boot**, bet atstājiet **TPM 2.0** ieslēgtu. Kad Omarchy būs instalēts, varēsiet [iestatīt Secure Boot](48-security.md#secure-boot).
+Pirms USB zibatmiņas sāknēšanas UEFI iestatījumos izslēdziet **Secure Boot**, bet atstājiet **TPM 2.0** ieslēgtu. Kad Omarchy būs instalēts, varēsiet [iestatīt Secure Boot](49-security.md#secure-boot).
 
 Tad atbildiet uz konfigurācijas jautājumiem un apstipriniet tos šādi:
 
@@ -24,17 +24,17 @@ Pilna diska šifrēšana neļaus startēšanas laikā ievadīt paroli no Bluetoo
 
 ### Instalēšana citam īpašniekam
 
-Ja iestatāt datoru kādam citam — ģimenes loceklim, jaunam darbiniekam, pircējam —, jums nevajadzētu atbildēt uz personīgajiem jautājumiem viņu vietā. Instalētāja pašā pirmajā ekrānā (tastatūras izvēlē) nospiediet `Ctrl + C`, un Omarchy piedāvās tā vietā sagatavot datoru citam īpašniekam. Sistēma tiek instalēta uzreiz, bet visa personīgā iestatīšana — tastatūras izkārtojums, lietotājvārds, parole — tiek atlikta līdz datora pirmajai sāknēšanai. Disks joprojām ir šifrēts, un parole, ko jaunais īpašnieks izvēlas šajā pirmajā sāknēšanā, kļūst arī par šifrēšanas paroli. (Datoru, ko jau esat lietojis, var nodot citam arī bez pārinstalēšanas — skatiet [datora atiestatīšana](48-security.md).)
+Ja iestatāt datoru kādam citam — ģimenes loceklim, jaunam darbiniekam, pircējam —, jums nevajadzētu atbildēt uz personīgajiem jautājumiem viņu vietā. Instalētāja pašā pirmajā ekrānā (tastatūras izvēlē) nospiediet `Ctrl + C`, un Omarchy piedāvās tā vietā sagatavot datoru citam īpašniekam. Sistēma tiek instalēta uzreiz, bet visa personīgā iestatīšana — tastatūras izkārtojums, lietotājvārds, parole — tiek atlikta līdz datora pirmajai sāknēšanai. Disks joprojām ir šifrēts, un parole, ko jaunais īpašnieks izvēlas šajā pirmajā sāknēšanā, kļūst arī par šifrēšanas paroli. (Datoru, ko jau esat lietojis, var nodot citam arī bez pārinstalēšanas — skatiet [datora atiestatīšana](49-security.md).)
 
 ### Instalēšana bez uzraudzības
 
-ISO var instalēties arī pilnīgi patstāvīgi — bez tastatūras, bez vedņa —, ja tam otrajā diskā iedod tā konfigurāciju. Tas ir veids, kā Omarchy izmantot kā bāzes attēlu VM un datoru parkam. Skatiet [instalēšana bez uzraudzības](51-unattended-installs.md).
+ISO var instalēties arī pilnīgi patstāvīgi — bez tastatūras, bez vedņa —, ja tam otrajā diskā iedod tā konfigurāciju. Tas ir veids, kā Omarchy izmantot kā bāzes attēlu VM un datoru parkam. Skatiet [instalēšana bez uzraudzības](06-unattended-installs.md).
 
 ### Šifrēšana
 
 Omarchy vienmēr tiek instalēts ar šifrēšanu. Tā ir droša, atbildīga izvēle jebkuram datoram, ko iespējams pazaudēt vai nozagt. Jūs nevēlaties, lai kāds, kam ir piekļuve jūsu aparatūrai, varētu tikt pie jūsu datiem!
 
-Datoram, kam jāsāknējas bez neviena klātbūtnes, kas ievadītu diska paroli, piemēram, attālinātam datoram vai tādam, ko esat nodevis aģentam, tā vietā ieslēdziet [pieteikšanos bez paroles](48-security.md#passwordless-login).
+Datoram, kam jāsāknējas bez neviena klātbūtnes, kas ievadītu diska paroli, piemēram, attālinātam datoram vai tādam, ko esat nodevis aģentam, tā vietā ieslēdziet [pieteikšanos bez paroles](49-security.md#passwordless-login).
 
 ### Valoda
 

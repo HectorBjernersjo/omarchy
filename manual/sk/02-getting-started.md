@@ -1,12 +1,12 @@
 # Začíname
 
-Omarchy sa inštaluje pomocou ISO. Môžete si vybrať medzi inštaláciou na celý disk, ktorá zaberie celý disk, alebo inštaláciou do voľného priestoru, ktorá umiestni Omarchy do neprideleného priestoru na disku — takto môžete mať dual boot popri Windowse alebo inom OS (pozrite si [inštalácia s dual bootom](50-dual-boot-install.md) — všimnite si, že vo Windowse budete musieť najprv vypnúť BitLocker). Tak či onak, inštalácia predvolene používa úplné šifrovanie a možnosť celého disku vymaže vybraný disk, takže si pred použitím existujúceho disku určite urobte zálohu!
+Omarchy sa inštaluje pomocou ISO. Môžete si vybrať medzi inštaláciou na celý disk, ktorá zaberie celý disk, alebo inštaláciou do voľného priestoru, ktorá umiestni Omarchy do neprideleného priestoru na disku — takto môžete mať dual boot popri Windowse alebo inom OS (pozrite si [inštalácia s dual bootom](04-dual-boot-install.md) — všimnite si, že vo Windowse budete musieť najprv vypnúť BitLocker). Tak či onak, inštalácia predvolene používa úplné šifrovanie a možnosť celého disku vymaže vybraný disk, takže si pred použitím existujúceho disku určite urobte zálohu!
 
-Na Macu s Apple Silicon inštalujete namiesto toho z macOS, bez ISO alebo USB kľúča. Pozrite si [Omarchy pre Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Na Macu s Apple Silicon inštalujete namiesto toho z macOS, bez ISO alebo USB kľúča. Pozrite si [Omarchy pre Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 Najprv si [stiahnite ISO Omarchy](https://omarchy.org/), dajte ho na USB kľúč (použite [Rufus](https://rufus.ie/) vo Windowse, [balenaEtcher](https://etcher.balena.io/) na Macu alebo [caligula](https://github.com/ifd3f/caligula) na Linuxe) a nabootujte z kľúča.
 
-Pred bootovaním z USB kľúča vypnite v nastaveniach UEFI **Secure Boot**, ale **TPM 2.0** nechajte zapnuté. [Secure Boot si môžete nastaviť](48-security.md#secure-boot), keď už bude Omarchy nainštalované.
+Pred bootovaním z USB kľúča vypnite v nastaveniach UEFI **Secure Boot**, ale **TPM 2.0** nechajte zapnuté. [Secure Boot si môžete nastaviť](49-security.md#secure-boot), keď už bude Omarchy nainštalované.
 
 Potom odpovedzte na konfiguračné otázky a potvrďte ich takto:
 
@@ -24,17 +24,17 @@ Teraz ste pripravení na Omarchy!
 
 ### Inštalácia pre iného majiteľa
 
-Ak nastavujete stroj pre niekoho iného — člena rodiny, nového zamestnanca, kupujúceho — nemali by ste osobné otázky zodpovedať za nich. Stlačte `Ctrl + C` na úplne prvej obrazovke inštalátora (výber klávesnice) a Omarchy namiesto toho ponúkne prípravu stroja pre iného majiteľa. Systém sa nainštaluje hneď, ale celé osobné nastavenie — rozloženie klávesnice, používateľské meno, heslo — sa odloží až do prvého spustenia stroja. Disk je stále šifrovaný a heslo, ktoré si nový majiteľ vyberie pri tom prvom spustení, sa stane aj šifrovacím heslom. (Stroj, ktorý ste už používali, môžete odovzdať aj bez preinštalovania — pozrite si [resetovanie počítača](48-security.md).)
+Ak nastavujete stroj pre niekoho iného — člena rodiny, nového zamestnanca, kupujúceho — nemali by ste osobné otázky zodpovedať za nich. Stlačte `Ctrl + C` na úplne prvej obrazovke inštalátora (výber klávesnice) a Omarchy namiesto toho ponúkne prípravu stroja pre iného majiteľa. Systém sa nainštaluje hneď, ale celé osobné nastavenie — rozloženie klávesnice, používateľské meno, heslo — sa odloží až do prvého spustenia stroja. Disk je stále šifrovaný a heslo, ktoré si nový majiteľ vyberie pri tom prvom spustení, sa stane aj šifrovacím heslom. (Stroj, ktorý ste už používali, môžete odovzdať aj bez preinštalovania — pozrite si [resetovanie počítača](49-security.md).)
 
 ### Bezobslužné inštalácie
 
-ISO sa dokáže nainštalovať aj úplne samo — bez klávesnice, bez sprievodcu — keď dostane svoju konfiguráciu na druhom disku. Takto môžete s Omarchy zaobchádzať ako so základným obrazom pre VM a flotily strojov. Pozrite si [bezobslužné inštalácie](51-unattended-installs.md).
+ISO sa dokáže nainštalovať aj úplne samo — bez klávesnice, bez sprievodcu — keď dostane svoju konfiguráciu na druhom disku. Takto môžete s Omarchy zaobchádzať ako so základným obrazom pre VM a flotily strojov. Pozrite si [bezobslužné inštalácie](06-unattended-installs.md).
 
 ### Šifrovanie
 
 Omarchy sa vždy inštaluje so šifrovaním. Je to bezpečná a zodpovedná voľba pre každý počítač, ktorý sa môže stratiť alebo ho môžu ukradnúť. Nechcete, aby sa ktokoľvek s prístupom k vášmu hardvéru dostal k vašim dátam!
 
-Pre stroj, ktorý sa musí spustiť bez toho, aby tam niekto bol a zadal heslo k disku, ako vzdialený stroj alebo stroj, ktorý ste odovzdali agentovi, si namiesto toho zapnite [prihlásenie bez hesla](48-security.md#passwordless-login).
+Pre stroj, ktorý sa musí spustiť bez toho, aby tam niekto bol a zadal heslo k disku, ako vzdialený stroj alebo stroj, ktorý ste odovzdali agentovi, si namiesto toho zapnite [prihlásenie bez hesla](49-security.md#passwordless-login).
 
 ### Jazyk
 

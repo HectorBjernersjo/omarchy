@@ -1,12 +1,12 @@
 # Kuanza
 
-Omarchy husakinishwa kwa kutumia ISO. Unaweza kuchagua kati ya usakinishaji wa diski nzima, ambao hutwaa hifadhi yote, au usakinishaji wa nafasi tupu, ambao huweka Omarchy katika nafasi ambayo haijatengwa kwenye hifadhi — hivyo ndivyo unavyoanzisha pamoja na Windows au Mfumo mwingine wa Uendeshaji (angalia [usakinishaji wa uanzishaji-mbili](50-dual-boot-install.md) — kumbuka kwamba utahitaji kuzima BitLocker kwenye Windows kwanza). Kwa vyovyote vile, usakinishaji huwa na usimbaji fiche kamili kwa chaguomsingi, na chaguo la diski nzima litafuta hifadhi iliyochaguliwa, kwa hiyo hakikisha umehifadhi nakala kabla ya kutumia iliyopo!
+Omarchy husakinishwa kwa kutumia ISO. Unaweza kuchagua kati ya usakinishaji wa diski nzima, ambao hutwaa hifadhi yote, au usakinishaji wa nafasi tupu, ambao huweka Omarchy katika nafasi ambayo haijatengwa kwenye hifadhi — hivyo ndivyo unavyoanzisha pamoja na Windows au Mfumo mwingine wa Uendeshaji (angalia [usakinishaji wa uanzishaji-mbili](04-dual-boot-install.md) — kumbuka kwamba utahitaji kuzima BitLocker kwenye Windows kwanza). Kwa vyovyote vile, usakinishaji huwa na usimbaji fiche kamili kwa chaguomsingi, na chaguo la diski nzima litafuta hifadhi iliyochaguliwa, kwa hiyo hakikisha umehifadhi nakala kabla ya kutumia iliyopo!
 
-Kwenye Mac yenye Apple Silicon, unasakinisha kutoka macOS badala yake, bila ISO wala kijiti cha USB. Angalia [Omarchy kwa Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Kwenye Mac yenye Apple Silicon, unasakinisha kutoka macOS badala yake, bila ISO wala kijiti cha USB. Angalia [Omarchy kwa Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 [Pakua Omarchy ISO](https://omarchy.org/) kwanza, iweke kwenye kijiti cha USB (tumia [Rufus](https://rufus.ie/) kwenye Windows, [balenaEtcher](https://etcher.balena.io/) kwenye Mac, au [caligula](https://github.com/ifd3f/caligula) kwenye Linux), kisha uanzishe kupitia kijiti hicho.
 
-Zima **Secure Boot** katika mipangilio yako ya UEFI kabla ya kuanzisha kijiti cha USB, lakini acha **TPM 2.0** ikiwa imewashwa. Unaweza [kuweka Secure Boot](48-security.md#secure-boot) mara tu Omarchy itakaposakinishwa.
+Zima **Secure Boot** katika mipangilio yako ya UEFI kabla ya kuanzisha kijiti cha USB, lakini acha **TPM 2.0** ikiwa imewashwa. Unaweza [kuweka Secure Boot](49-security.md#secure-boot) mara tu Omarchy itakaposakinishwa.
 
 Kisha jibu maswali ya usanidi, na uyathibitishe kama hivi:
 
@@ -24,17 +24,17 @@ Usimbaji fiche wa diski nzima hautakuruhusu kuingiza nenosiri kutoka kwenye kibo
 
 ### Kusakinisha kwa ajili ya mmiliki mwingine
 
-Ikiwa unaandaa mashine kwa ajili ya mtu mwingine — mwanafamilia, mfanyakazi mpya, mnunuzi — hupaswi kujibu maswali ya kibinafsi kwa niaba yao. Bonyeza `Ctrl + C` kwenye skrini ya kwanza kabisa ya kisakinishi (uchaguzi wa kibodi), na Omarchy itajitolea kuandaa mashine kwa ajili ya mmiliki mwingine badala yake. Mfumo husakinishwa mara moja, lakini usanidi wote wa kibinafsi — mpangilio wa kibodi, jina la mtumiaji, nenosiri — huahirishwa hadi mashine itakapoanzishwa kwa mara ya kwanza. Hifadhi bado imesimbwa kwa fiche, na nenosiri ambalo mmiliki mpya atalichagua kwenye uanzishaji huo wa kwanza huwa pia nenosiri la usimbaji fiche. (Mashine ambayo tayari umekuwa ukiitumia inaweza pia kukabidhiwa bila kusakinisha upya — angalia [kuweka upya kompyuta](48-security.md).)
+Ikiwa unaandaa mashine kwa ajili ya mtu mwingine — mwanafamilia, mfanyakazi mpya, mnunuzi — hupaswi kujibu maswali ya kibinafsi kwa niaba yao. Bonyeza `Ctrl + C` kwenye skrini ya kwanza kabisa ya kisakinishi (uchaguzi wa kibodi), na Omarchy itajitolea kuandaa mashine kwa ajili ya mmiliki mwingine badala yake. Mfumo husakinishwa mara moja, lakini usanidi wote wa kibinafsi — mpangilio wa kibodi, jina la mtumiaji, nenosiri — huahirishwa hadi mashine itakapoanzishwa kwa mara ya kwanza. Hifadhi bado imesimbwa kwa fiche, na nenosiri ambalo mmiliki mpya atalichagua kwenye uanzishaji huo wa kwanza huwa pia nenosiri la usimbaji fiche. (Mashine ambayo tayari umekuwa ukiitumia inaweza pia kukabidhiwa bila kusakinisha upya — angalia [kuweka upya kompyuta](49-security.md).)
 
 ### Usakinishaji usiohitaji mtumiaji
 
-ISO inaweza pia kusakinisha yenyewe kabisa — bila kibodi, bila mchawi — inapopewa usanidi wake kwenye hifadhi ya pili. Hiyo ndiyo njia ya kuchukulia Omarchy kama picha ya msingi kwa ajili ya VM na mashine za kundi kubwa. Angalia [usakinishaji usiohitaji mtumiaji](51-unattended-installs.md).
+ISO inaweza pia kusakinisha yenyewe kabisa — bila kibodi, bila mchawi — inapopewa usanidi wake kwenye hifadhi ya pili. Hiyo ndiyo njia ya kuchukulia Omarchy kama picha ya msingi kwa ajili ya VM na mashine za kundi kubwa. Angalia [usakinishaji usiohitaji mtumiaji](06-unattended-installs.md).
 
 ### Usimbaji fiche
 
 Omarchy husakinishwa kila mara ikiwa na usimbaji fiche. Ni chaguo salama na la kuwajibika kwa kompyuta yoyote inayoweza kupotea au kuibiwa. Hutaki mtu yeyote mwenye ufikiaji wa maunzi yako aweze kupata data yako!
 
-Kwa mashine ambayo lazima ianzishwe bila mtu yeyote wa kuandika nenosiri la diski, kama mashine ya mbali au ile uliyomkabidhi wakala, washa [Kuingia bila nenosiri](48-security.md#passwordless-login) badala yake.
+Kwa mashine ambayo lazima ianzishwe bila mtu yeyote wa kuandika nenosiri la diski, kama mashine ya mbali au ile uliyomkabidhi wakala, washa [Kuingia bila nenosiri](49-security.md#passwordless-login) badala yake.
 
 ### Lugha
 

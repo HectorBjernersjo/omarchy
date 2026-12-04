@@ -1,12 +1,12 @@
 # Komme i gang
 
-Omarchy installeres med en ISO. Du kan velge mellom en installasjon på hele disken, som tar over hele disken, eller en installasjon på ledig plass, som legger Omarchy på den ikke-allokerte plassen på en disk — det er slik du dual-booter ved siden av Windows eller et annet OS (se [installasjon med dual boot](50-dual-boot-install.md) — merk at du først må slå av BitLocker i Windows). Uansett er standarden full kryptering, og alternativet for hele disken vil slette den valgte disken, så sørg for å ta en sikkerhetskopi før du bruker en eksisterende disk!
+Omarchy installeres med en ISO. Du kan velge mellom en installasjon på hele disken, som tar over hele disken, eller en installasjon på ledig plass, som legger Omarchy på den ikke-allokerte plassen på en disk — det er slik du dual-booter ved siden av Windows eller et annet OS (se [installasjon med dual boot](04-dual-boot-install.md) — merk at du først må slå av BitLocker i Windows). Uansett er standarden full kryptering, og alternativet for hele disken vil slette den valgte disken, så sørg for å ta en sikkerhetskopi før du bruker en eksisterende disk!
 
-På en Apple Silicon Mac installerer du i stedet fra macOS, uten ISO eller USB-pinne. Se [Omarchy for Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+På en Apple Silicon Mac installerer du i stedet fra macOS, uten ISO eller USB-pinne. Se [Omarchy for Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 [Last ned Omarchy ISO-en](https://omarchy.org/) først, legg den på en USB-pinne (bruk [Rufus](https://rufus.ie/) på Windows, [balenaEtcher](https://etcher.balena.io/) på Mac eller [caligula](https://github.com/ifd3f/caligula) på Linux), og start opp fra pinnen.
 
-Slå av **Secure Boot** i UEFI-innstillingene før du starter opp fra USB-pinnen, men la **TPM 2.0** stå på. Du kan [sette opp Secure Boot](48-security.md#secure-boot) når Omarchy er installert.
+Slå av **Secure Boot** i UEFI-innstillingene før du starter opp fra USB-pinnen, men la **TPM 2.0** stå på. Du kan [sette opp Secure Boot](49-security.md#secure-boot) når Omarchy er installert.
 
 Svar deretter på konfigurasjonsspørsmålene, og bekreft dem slik:
 
@@ -24,17 +24,17 @@ Krypteringen av hele disken lar deg ikke skrive inn passordet fra et Bluetooth-t
 
 ### Installere for en annen eier
 
-Hvis du setter opp en maskin for noen andre — et familiemedlem, en ny ansatt, en kjøper — bør du ikke svare på de personlige spørsmålene på deres vegne. Trykk `Ctrl + C` på det aller første skjermbildet i installasjonsprogrammet (tastaturvalget), så vil Omarchy i stedet tilby å klargjøre maskinen for en annen eier. Systemet installeres med en gang, men alt det personlige oppsettet — tastaturoppsett, brukernavn, passord — utsettes til maskinen starter for første gang. Disken er fortsatt kryptert, og passordet den nye eieren velger ved den første oppstarten, blir også krypteringspassordet. (En maskin du allerede har brukt, kan også overleveres uten ny installasjon — se [nullstille datamaskinen](48-security.md).)
+Hvis du setter opp en maskin for noen andre — et familiemedlem, en ny ansatt, en kjøper — bør du ikke svare på de personlige spørsmålene på deres vegne. Trykk `Ctrl + C` på det aller første skjermbildet i installasjonsprogrammet (tastaturvalget), så vil Omarchy i stedet tilby å klargjøre maskinen for en annen eier. Systemet installeres med en gang, men alt det personlige oppsettet — tastaturoppsett, brukernavn, passord — utsettes til maskinen starter for første gang. Disken er fortsatt kryptert, og passordet den nye eieren velger ved den første oppstarten, blir også krypteringspassordet. (En maskin du allerede har brukt, kan også overleveres uten ny installasjon — se [nullstille datamaskinen](49-security.md).)
 
 ### Ubetjente installasjoner
 
-ISO-en kan også installere helt på egen hånd — uten tastatur, uten veiviser — når den får konfigurasjonen sin på en annen disk. Det er måten å behandle Omarchy som et basisbilde for VM-er og maskinparker på. Se [ubetjente installasjoner](51-unattended-installs.md).
+ISO-en kan også installere helt på egen hånd — uten tastatur, uten veiviser — når den får konfigurasjonen sin på en annen disk. Det er måten å behandle Omarchy som et basisbilde for VM-er og maskinparker på. Se [ubetjente installasjoner](06-unattended-installs.md).
 
 ### Kryptering
 
 Omarchy installeres alltid med kryptering. Det er det trygge, ansvarlige valget for enhver datamaskin som overhodet kan bli mistet eller stjålet. Du vil ikke at noen med tilgang til maskinvaren din skal kunne få tak i dataene dine!
 
-For en maskin som må starte uten at noen er der til å skrive inn diskpassordet, som en ekstern maskin eller en du har gitt til en agent, slår du i stedet på [Passordfri pålogging](48-security.md#passwordless-login).
+For en maskin som må starte uten at noen er der til å skrive inn diskpassordet, som en ekstern maskin eller en du har gitt til en agent, slår du i stedet på [Passordfri pålogging](49-security.md#passwordless-login).
 
 ### Språk
 

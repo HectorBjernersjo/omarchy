@@ -1,12 +1,12 @@
 # Pagsisimula
 
-Ini-install ang Omarchy gamit ang isang ISO. Maaari kang pumili sa pagitan ng full-disk install, na sakop ang buong drive, o free-space install, na naglalagay ng Omarchy sa hindi pa nakalaang espasyo sa isang drive — ganyan ka mag-dual boot kasama ng Windows o ng ibang OS (tingnan ang [dual-boot install](50-dual-boot-install.md) — tandaan na kailangan mo munang i-off ang BitLocker sa Windows). Alinman dito, naka-full encryption ang installation bilang default, at buburahin ng full-disk option ang napiling drive, kaya siguraduhing mag-backup bago gumamit ng dati nang drive!
+Ini-install ang Omarchy gamit ang isang ISO. Maaari kang pumili sa pagitan ng full-disk install, na sakop ang buong drive, o free-space install, na naglalagay ng Omarchy sa hindi pa nakalaang espasyo sa isang drive — ganyan ka mag-dual boot kasama ng Windows o ng ibang OS (tingnan ang [dual-boot install](04-dual-boot-install.md) — tandaan na kailangan mo munang i-off ang BitLocker sa Windows). Alinman dito, naka-full encryption ang installation bilang default, at buburahin ng full-disk option ang napiling drive, kaya siguraduhing mag-backup bago gumamit ng dati nang drive!
 
-Sa Apple Silicon Mac, mag-i-install ka mula sa macOS sa halip, nang walang ISO o USB stick. Tingnan ang [Omarchy para sa Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Sa Apple Silicon Mac, mag-i-install ka mula sa macOS sa halip, nang walang ISO o USB stick. Tingnan ang [Omarchy para sa Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 [I-download ang Omarchy ISO](https://omarchy.org/) muna, ilagay ito sa isang USB stick (gamitin ang [Rufus](https://rufus.ie/) sa Windows, [balenaEtcher](https://etcher.balena.io/) sa Mac, o [caligula](https://github.com/ifd3f/caligula) sa Linux), at mag-boot mula sa stick.
 
-I-off ang **Secure Boot** sa iyong UEFI settings bago i-boot ang USB stick, pero iwanang naka-on ang **TPM 2.0**. Maaari mong [i-set up ang Secure Boot](48-security.md#secure-boot) kapag na-install na ang Omarchy.
+I-off ang **Secure Boot** sa iyong UEFI settings bago i-boot ang USB stick, pero iwanang naka-on ang **TPM 2.0**. Maaari mong [i-set up ang Secure Boot](49-security.md#secure-boot) kapag na-install na ang Omarchy.
 
 Pagkatapos, sagutin ang mga tanong sa configuration, at kumpirmahin ang mga ito nang ganito:
 
@@ -24,17 +24,17 @@ Hindi ka papayagan ng full-disk encryption na ipasok ang password mula sa isang 
 
 ### Pag-install para sa ibang may-ari
 
-Kung nagse-set up ka ng makina para sa ibang tao — isang kapamilya, isang bagong empleyado, isang mamimili — hindi mo dapat sinasagot ang mga personal na tanong para sa kanila. Pindutin ang `Ctrl + C` sa pinakaunang screen ng installer (ang pagpili ng keyboard), at iaalok ng Omarchy na ihanda ang makina para sa ibang may-ari sa halip. Agad na mai-install ang system, pero ang lahat ng personal na setup — keyboard layout, username, password — ay ipagpapaliban hanggang sa unang pag-boot ng makina. Naka-encrypt pa rin ang drive, at ang password na pipiliin ng bagong may-ari sa unang boot na iyon ang magiging encryption password din. (Ang makinang nagamit mo na ay maaari ring ibigay nang hindi nagre-reinstall — tingnan ang [pag-reset ng computer](48-security.md).)
+Kung nagse-set up ka ng makina para sa ibang tao — isang kapamilya, isang bagong empleyado, isang mamimili — hindi mo dapat sinasagot ang mga personal na tanong para sa kanila. Pindutin ang `Ctrl + C` sa pinakaunang screen ng installer (ang pagpili ng keyboard), at iaalok ng Omarchy na ihanda ang makina para sa ibang may-ari sa halip. Agad na mai-install ang system, pero ang lahat ng personal na setup — keyboard layout, username, password — ay ipagpapaliban hanggang sa unang pag-boot ng makina. Naka-encrypt pa rin ang drive, at ang password na pipiliin ng bagong may-ari sa unang boot na iyon ang magiging encryption password din. (Ang makinang nagamit mo na ay maaari ring ibigay nang hindi nagre-reinstall — tingnan ang [pag-reset ng computer](49-security.md).)
 
 ### Mga unattended na install
 
-Maaari ring mag-install nang mag-isa ang ISO — walang keyboard, walang wizard — kapag ibinigay dito ang configuration nito sa pangalawang drive. Iyan ang paraan para ituring ang Omarchy bilang base image para sa mga VM at mga fleet machine. Tingnan ang [mga unattended na install](51-unattended-installs.md).
+Maaari ring mag-install nang mag-isa ang ISO — walang keyboard, walang wizard — kapag ibinigay dito ang configuration nito sa pangalawang drive. Iyan ang paraan para ituring ang Omarchy bilang base image para sa mga VM at mga fleet machine. Tingnan ang [mga unattended na install](06-unattended-installs.md).
 
 ### Pag-encrypt
 
 Palaging ini-install ang Omarchy na may encryption. Ito ang ligtas at responsableng pagpipilian para sa anumang computer na maaaring mawala o manakaw. Ayaw mong makuha ng sinumang may access sa iyong hardware ang iyong data!
 
-Para sa makinang kailangang mag-boot nang walang sinumang naroon para i-type ang disk password, tulad ng remote na makina o makinang ibinigay mo sa isang agent, i-on ang [login na walang password](48-security.md#passwordless-login) sa halip.
+Para sa makinang kailangang mag-boot nang walang sinumang naroon para i-type ang disk password, tulad ng remote na makina o makinang ibinigay mo sa isang agent, i-on ang [login na walang password](49-security.md#passwordless-login) sa halip.
 
 ### Wika
 

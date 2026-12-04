@@ -1,12 +1,12 @@
 # Premiers pas
 
-Omarchy s'installe à l'aide d'une ISO. Vous pouvez choisir entre une installation sur disque entier, qui occupe l'intégralité du disque, ou une installation dans l'espace libre, qui place Omarchy dans l'espace non alloué d'un disque — c'est ainsi que vous pouvez démarrer en dual boot aux côtés de Windows ou d'un autre OS (voir [installation en dual boot](50-dual-boot-install.md) — notez que vous devrez d'abord désactiver BitLocker dans Windows). Dans les deux cas, l'installation active par défaut le chiffrement complet, et l'option disque entier effacera le disque sélectionné, alors pensez bien à faire une sauvegarde avant d'utiliser un disque existant !
+Omarchy s'installe à l'aide d'une ISO. Vous pouvez choisir entre une installation sur disque entier, qui occupe l'intégralité du disque, ou une installation dans l'espace libre, qui place Omarchy dans l'espace non alloué d'un disque — c'est ainsi que vous pouvez démarrer en dual boot aux côtés de Windows ou d'un autre OS (voir [installation en dual boot](04-dual-boot-install.md) — notez que vous devrez d'abord désactiver BitLocker dans Windows). Dans les deux cas, l'installation active par défaut le chiffrement complet, et l'option disque entier effacera le disque sélectionné, alors pensez bien à faire une sauvegarde avant d'utiliser un disque existant !
 
-Sur un Mac Apple Silicon, l'installation se fait plutôt depuis macOS, sans ISO ni clé USB. Voir [Omarchy pour Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Sur un Mac Apple Silicon, l'installation se fait plutôt depuis macOS, sans ISO ni clé USB. Voir [Omarchy pour Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 [Téléchargez l'ISO d'Omarchy](https://omarchy.org/) d'abord, placez-la sur une clé USB (utilisez [Rufus](https://rufus.ie/) sous Windows, [balenaEtcher](https://etcher.balena.io/) sur Mac, ou [caligula](https://github.com/ifd3f/caligula) sous Linux), et démarrez depuis la clé.
 
-Désactivez le **Secure Boot** dans vos paramètres UEFI avant de démarrer depuis la clé USB, mais laissez le **TPM 2.0** activé. Vous pourrez [configurer le Secure Boot](48-security.md#secure-boot) une fois Omarchy installé.
+Désactivez le **Secure Boot** dans vos paramètres UEFI avant de démarrer depuis la clé USB, mais laissez le **TPM 2.0** activé. Vous pourrez [configurer le Secure Boot](49-security.md#secure-boot) une fois Omarchy installé.
 
 Répondez ensuite aux questions de configuration, et confirmez-les comme ceci :
 
@@ -24,17 +24,17 @@ Le chiffrement complet du disque ne vous permettra pas de saisir le mot de passe
 
 ### Installation pour un autre propriétaire
 
-Si vous préparez une machine pour quelqu'un d'autre — un membre de votre famille, un nouvel employé, un acheteur — vous ne devriez pas répondre aux questions personnelles à sa place. Appuyez sur `Ctrl + C` sur le tout premier écran de l'installateur (la sélection du clavier), et Omarchy vous proposera de préparer la machine pour un autre propriétaire à la place. Le système s'installe immédiatement, mais toute la configuration personnelle — disposition du clavier, nom d'utilisateur, mot de passe — est repoussée jusqu'au premier démarrage de la machine. Le disque reste chiffré, et le mot de passe que le nouveau propriétaire choisit lors de ce premier démarrage devient aussi le mot de passe de chiffrement. (Une machine que vous avez déjà utilisée peut aussi être transmise sans réinstallation — voir [réinitialiser l'ordinateur](48-security.md).)
+Si vous préparez une machine pour quelqu'un d'autre — un membre de votre famille, un nouvel employé, un acheteur — vous ne devriez pas répondre aux questions personnelles à sa place. Appuyez sur `Ctrl + C` sur le tout premier écran de l'installateur (la sélection du clavier), et Omarchy vous proposera de préparer la machine pour un autre propriétaire à la place. Le système s'installe immédiatement, mais toute la configuration personnelle — disposition du clavier, nom d'utilisateur, mot de passe — est repoussée jusqu'au premier démarrage de la machine. Le disque reste chiffré, et le mot de passe que le nouveau propriétaire choisit lors de ce premier démarrage devient aussi le mot de passe de chiffrement. (Une machine que vous avez déjà utilisée peut aussi être transmise sans réinstallation — voir [réinitialiser l'ordinateur](49-security.md).)
 
 ### Installations sans surveillance
 
-L'ISO peut aussi s'installer entièrement toute seule — sans clavier, sans assistant — lorsqu'on lui fournit sa configuration sur un second disque. C'est la manière de traiter Omarchy comme une image de base pour les VM et les parcs de machines. Voir [installations sans surveillance](51-unattended-installs.md).
+L'ISO peut aussi s'installer entièrement toute seule — sans clavier, sans assistant — lorsqu'on lui fournit sa configuration sur un second disque. C'est la manière de traiter Omarchy comme une image de base pour les VM et les parcs de machines. Voir [installations sans surveillance](06-unattended-installs.md).
 
 ### Chiffrement
 
 Omarchy est toujours installé avec chiffrement. C'est le choix sûr et responsable pour tout ordinateur susceptible d'être perdu ou volé. Vous ne voulez pas que n'importe qui ayant accès à votre matériel puisse récupérer vos données !
 
-Pour une machine qui doit démarrer sans personne sur place pour saisir le mot de passe du disque, comme une machine distante ou une machine que vous avez confiée à un agent, activez plutôt la [connexion sans mot de passe](48-security.md#passwordless-login).
+Pour une machine qui doit démarrer sans personne sur place pour saisir le mot de passe du disque, comme une machine distante ou une machine que vous avez confiée à un agent, activez plutôt la [connexion sans mot de passe](49-security.md#passwordless-login).
 
 ### Langue
 

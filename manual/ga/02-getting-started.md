@@ -1,12 +1,12 @@
 # Ag Tosú
 
-Suiteáiltear Omarchy le ISO. Is féidir leat roghnú idir suiteáil lán-diosca, a ghlacann seilbh ar an tiomántán ar fad, nó suiteáil spáis shaor, a chuireann Omarchy sa spás neamhleithdháilte ar thiomántán — sin é an chaoi a ndéanann tú dé-bhútáil taobh le Windows nó córas oibriúcháin eile (féach [suiteáil dé-bhútála](50-dual-boot-install.md) — tabhair faoi deara go mbeidh ort BitLocker a mhúchadh in Windows ar dtús). Cibé bealach, is é criptiú iomlán an réamhshocrú don tsuiteáil, agus glanfaidh an rogha lán-diosca an tiomántán roghnaithe, mar sin déan cinnte cúltaca a dhéanamh sula n-úsáideann tú ceann atá ann cheana!
+Suiteáiltear Omarchy le ISO. Is féidir leat roghnú idir suiteáil lán-diosca, a ghlacann seilbh ar an tiomántán ar fad, nó suiteáil spáis shaor, a chuireann Omarchy sa spás neamhleithdháilte ar thiomántán — sin é an chaoi a ndéanann tú dé-bhútáil taobh le Windows nó córas oibriúcháin eile (féach [suiteáil dé-bhútála](04-dual-boot-install.md) — tabhair faoi deara go mbeidh ort BitLocker a mhúchadh in Windows ar dtús). Cibé bealach, is é criptiú iomlán an réamhshocrú don tsuiteáil, agus glanfaidh an rogha lán-diosca an tiomántán roghnaithe, mar sin déan cinnte cúltaca a dhéanamh sula n-úsáideann tú ceann atá ann cheana!
 
-Ar Mac Apple Silicon, suiteálann tú ó macOS ina ionad sin, gan ISO ná bata USB. Féach [Omarchy le haghaidh Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Ar Mac Apple Silicon, suiteálann tú ó macOS ina ionad sin, gan ISO ná bata USB. Féach [Omarchy le haghaidh Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 [Íoslódáil ISO Omarchy](https://omarchy.org/) ar dtús, cuir ar bhata USB é (bain úsáid as [Rufus](https://rufus.ie/) ar Windows, [balenaEtcher](https://etcher.balena.io/) ar Mac, nó [caligula](https://github.com/ifd3f/caligula) ar Linux), agus bútáil ón mbata.
 
-Múch **Secure Boot** i do shocruithe UEFI sula mbútálann tú an bata USB, ach fág **TPM 2.0** ar siúl. Is féidir leat [Secure Boot a shocrú](48-security.md#secure-boot) nuair a bheidh Omarchy suiteáilte.
+Múch **Secure Boot** i do shocruithe UEFI sula mbútálann tú an bata USB, ach fág **TPM 2.0** ar siúl. Is féidir leat [Secure Boot a shocrú](49-security.md#secure-boot) nuair a bheidh Omarchy suiteáilte.
 
 Ansin freagair na ceisteanna cumraíochta, agus deimhnigh iad mar seo:
 
@@ -24,17 +24,17 @@ Ní ligfidh criptiú lán-diosca duit an focal faire a iontráil ó mhéarchlár
 
 ### Suiteáil d'úinéir eile
 
-Má tá meaisín á shocrú agat do dhuine eile — ball teaghlaigh, fostaí nua, ceannaitheoir — níor cheart duit na ceisteanna pearsanta a fhreagairt ar a son. Buail `Ctrl + C` ar an gcéad scáileán den suiteálaí (roghnú an mhéarchláir), agus tairgfidh Omarchy an meaisín a ullmhú d'úinéir eile ina ionad sin. Suiteálann an córas láithreach, ach cuirtear an socrú pearsanta ar fad — leagan amach an mhéarchláir, ainm úsáideora, focal faire — ar athlá go dtí go mbútálann an meaisín den chéad uair. Tá an tiomántán criptithe fós, agus déantar focal faire criptithe freisin den fhocal faire a roghnaíonn an t-úinéir nua ag an gcéad bútáil sin. (Is féidir meaisín a bhí in úsáid agat cheana a thabhairt ar aghaidh gan athshuiteáil freisin — féach [an ríomhaire a athshocrú](48-security.md).)
+Má tá meaisín á shocrú agat do dhuine eile — ball teaghlaigh, fostaí nua, ceannaitheoir — níor cheart duit na ceisteanna pearsanta a fhreagairt ar a son. Buail `Ctrl + C` ar an gcéad scáileán den suiteálaí (roghnú an mhéarchláir), agus tairgfidh Omarchy an meaisín a ullmhú d'úinéir eile ina ionad sin. Suiteálann an córas láithreach, ach cuirtear an socrú pearsanta ar fad — leagan amach an mhéarchláir, ainm úsáideora, focal faire — ar athlá go dtí go mbútálann an meaisín den chéad uair. Tá an tiomántán criptithe fós, agus déantar focal faire criptithe freisin den fhocal faire a roghnaíonn an t-úinéir nua ag an gcéad bútáil sin. (Is féidir meaisín a bhí in úsáid agat cheana a thabhairt ar aghaidh gan athshuiteáil freisin — féach [an ríomhaire a athshocrú](49-security.md).)
 
 ### Suiteálacha gan duine i láthair
 
-Is féidir leis an ISO suiteáil go hiomlán leis féin freisin — gan méarchlár, gan treoraí — nuair a thugtar a chumraíocht dó ar dhara tiomántán. Sin é an chaoi le caitheamh le Omarchy mar bhuníomhá le haghaidh VMs agus meaisíní flít. Féach [suiteálacha gan duine i láthair](51-unattended-installs.md).
+Is féidir leis an ISO suiteáil go hiomlán leis féin freisin — gan méarchlár, gan treoraí — nuair a thugtar a chumraíocht dó ar dhara tiomántán. Sin é an chaoi le caitheamh le Omarchy mar bhuníomhá le haghaidh VMs agus meaisíní flít. Féach [suiteálacha gan duine i láthair](06-unattended-installs.md).
 
 ### Criptiú
 
 Suiteáiltear Omarchy le criptiú i gcónaí. Is é an rogha shábháilte, fhreagrach é d'aon ríomhaire a d'fhéadfaí a chailleadh nó a ghoid. Níl tú ag iarraidh go mbeadh duine ar bith a bhfuil rochtain aige ar do chrua-earraí in ann do shonraí a fháil!
 
-Do mheaisín a chaithfidh bútáil gan aon duine ann chun focal faire an diosca a chlóscríobh, cosúil le meaisín cianda nó ceann a thug tú do ghníomhaire, cuir [Logáil isteach gan focal faire](48-security.md#passwordless-login) ar siúl ina ionad sin.
+Do mheaisín a chaithfidh bútáil gan aon duine ann chun focal faire an diosca a chlóscríobh, cosúil le meaisín cianda nó ceann a thug tú do ghníomhaire, cuir [Logáil isteach gan focal faire](49-security.md#passwordless-login) ar siúl ina ionad sin.
 
 ### Teanga
 

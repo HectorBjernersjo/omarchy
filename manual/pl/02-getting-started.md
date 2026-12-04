@@ -1,12 +1,12 @@
 # Pierwsze kroki
 
-Omarchy instaluje się przy użyciu obrazu ISO. Możesz wybrać instalację na całym dysku, która przejmuje cały dysk, albo instalację w wolnym miejscu, która umieszcza Omarchy w nieprzydzielonym miejscu na dysku — tak właśnie działa dual boot obok Windowsa albo innego systemu operacyjnego (zobacz [instalacja dual boot](50-dual-boot-install.md) — pamiętaj, że najpierw musisz wyłączyć BitLocker w Windowsie). Tak czy inaczej, instalacja domyślnie używa pełnego szyfrowania, a opcja całego dysku wyczyści wybrany dysk, więc koniecznie zrób kopię zapasową, zanim użyjesz istniejącego dysku!
+Omarchy instaluje się przy użyciu obrazu ISO. Możesz wybrać instalację na całym dysku, która przejmuje cały dysk, albo instalację w wolnym miejscu, która umieszcza Omarchy w nieprzydzielonym miejscu na dysku — tak właśnie działa dual boot obok Windowsa albo innego systemu operacyjnego (zobacz [instalacja dual boot](04-dual-boot-install.md) — pamiętaj, że najpierw musisz wyłączyć BitLocker w Windowsie). Tak czy inaczej, instalacja domyślnie używa pełnego szyfrowania, a opcja całego dysku wyczyści wybrany dysk, więc koniecznie zrób kopię zapasową, zanim użyjesz istniejącego dysku!
 
-Na Macu z Apple Silicon instalujesz z poziomu macOS, bez ISO ani pendrive'a USB. Zobacz [Omarchy dla Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon).
+Na Macu z Apple Silicon instalujesz z poziomu macOS, bez ISO ani pendrive'a USB. Zobacz [Omarchy dla Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
 Najpierw [pobierz ISO Omarchy](https://omarchy.org/), umieść je na pendrive'ie USB (użyj [Rufus](https://rufus.ie/) w Windowsie, [balenaEtcher](https://etcher.balena.io/) na Macu albo [caligula](https://github.com/ifd3f/caligula) w Linuksie) i uruchom komputer z pendrive'a.
 
-Wyłącz **Secure Boot** w ustawieniach UEFI przed uruchomieniem z pendrive'a USB, ale zostaw włączone **TPM 2.0**. Możesz [skonfigurować Secure Boot](48-security.md#secure-boot), gdy Omarchy będzie już zainstalowane.
+Wyłącz **Secure Boot** w ustawieniach UEFI przed uruchomieniem z pendrive'a USB, ale zostaw włączone **TPM 2.0**. Możesz [skonfigurować Secure Boot](49-security.md#secure-boot), gdy Omarchy będzie już zainstalowane.
 
 Potem odpowiedz na pytania konfiguracyjne i potwierdź je w ten sposób:
 
@@ -24,17 +24,17 @@ Pełne szyfrowanie dysku nie pozwoli ci wpisać hasła z klawiatury Bluetooth pr
 
 ### Instalowanie dla innego właściciela
 
-Jeśli przygotowujesz maszynę dla kogoś innego — członka rodziny, nowego pracownika, kupującego — nie powinieneś odpowiadać na osobiste pytania w jego imieniu. Naciśnij `Ctrl + C` na samym pierwszym ekranie instalatora (wybór klawiatury), a Omarchy zaproponuje przygotowanie maszyny dla innego właściciela. System instaluje się od razu, ale cała osobista konfiguracja — układ klawiatury, nazwa użytkownika, hasło — jest odkładana do pierwszego uruchomienia maszyny. Dysk nadal jest zaszyfrowany, a hasło, które nowy właściciel wybierze przy tym pierwszym uruchomieniu, staje się też hasłem szyfrowania. (Maszynę, której już używałeś, też można przekazać bez ponownej instalacji — zobacz [resetowanie komputera](48-security.md).)
+Jeśli przygotowujesz maszynę dla kogoś innego — członka rodziny, nowego pracownika, kupującego — nie powinieneś odpowiadać na osobiste pytania w jego imieniu. Naciśnij `Ctrl + C` na samym pierwszym ekranie instalatora (wybór klawiatury), a Omarchy zaproponuje przygotowanie maszyny dla innego właściciela. System instaluje się od razu, ale cała osobista konfiguracja — układ klawiatury, nazwa użytkownika, hasło — jest odkładana do pierwszego uruchomienia maszyny. Dysk nadal jest zaszyfrowany, a hasło, które nowy właściciel wybierze przy tym pierwszym uruchomieniu, staje się też hasłem szyfrowania. (Maszynę, której już używałeś, też można przekazać bez ponownej instalacji — zobacz [resetowanie komputera](49-security.md).)
 
 ### Instalacje nienadzorowane
 
-ISO może też zainstalować się całkowicie samodzielnie — bez klawiatury, bez kreatora — gdy otrzyma swoją konfigurację na drugim dysku. Tak właśnie należy traktować Omarchy jako obraz bazowy dla VM i maszyn flotowych. Zobacz [instalacje nienadzorowane](51-unattended-installs.md).
+ISO może też zainstalować się całkowicie samodzielnie — bez klawiatury, bez kreatora — gdy otrzyma swoją konfigurację na drugim dysku. Tak właśnie należy traktować Omarchy jako obraz bazowy dla VM i maszyn flotowych. Zobacz [instalacje nienadzorowane](06-unattended-installs.md).
 
 ### Szyfrowanie
 
 Omarchy jest zawsze instalowane z szyfrowaniem. To bezpieczny, odpowiedzialny wybór dla każdego komputera, który może zostać zgubiony albo ukradziony. Nie chcesz, żeby ktokolwiek z dostępem do twojego sprzętu mógł dostać się do twoich danych!
 
-W przypadku maszyny, która musi się uruchomić bez nikogo, kto wpisze hasło dysku, jak maszyna zdalna albo taka, którą przekazałeś agentowi, włącz zamiast tego [logowanie bez hasła](48-security.md#passwordless-login).
+W przypadku maszyny, która musi się uruchomić bez nikogo, kto wpisze hasło dysku, jak maszyna zdalna albo taka, którą przekazałeś agentowi, włącz zamiast tego [logowanie bez hasła](49-security.md#passwordless-login).
 
 ### Język
 
